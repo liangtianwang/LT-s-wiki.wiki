@@ -2,7 +2,12 @@
 
 ## 05/02/2020
 * Installed database tables at google cloud
-* Use `Scaffold-DbContext "Server=34.87.237.207;Database=CWH;User Id=sqlserver;Password=123456;" Microsoft.EntityFrameworkCore.SqlServer -OutputDir Model -force -verbose` to update Model from database (reverse engineering)
+* Use `Scaffold-DbContext "Server=34.87.237.207;Database=CWH;User Id=sqlserver;Password=123456;" Microsoft.EntityFrameworkCore.SqlServer -OutputDir Model -force -verbose -DataAnnotations` to update Model from database (reverse engineering)
+  * to force override the existing model classes
+  * to show details while work is being done
+  * to use annotations rather than Fluent API
+
+Resource: [Reverse Engineering](https://docs.microsoft.com/en-us/ef/core/managing-schemas/scaffolding)
 
 ## 01/02/2020 - 03/02/2020
 * <em>Agile Software Development - Principles, Patterns, and Practices</em> - Reading Section I
