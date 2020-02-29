@@ -1,5 +1,12 @@
 # LTW'S developer dairy
 
+## 29/02/202
+* Updated CWH model using EF core Migration 
+* `add-migration InitialCreate -Context _DBContext` to get inital files, all commands see [here](https://docs.microsoft.com/en-us/ef/core/miscellaneous/cli/powershell)
+* `dotnet -h` for .NET Core CLI help
+* Created db connection string in json file
+* 'Update-Database -Context _DBContext' to apply project schema to db
+
 ## 05/02/2020
 * Installed database tables at google cloud
 * Use `Scaffold-DbContext "Server=34.87.237.207;Database=CWH;User Id=sqlserver;Password=123456;" Microsoft.EntityFrameworkCore.SqlServer -OutputDir Model -force -verbose -DataAnnotations` to update Model from database (reverse engineering)
