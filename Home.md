@@ -6,8 +6,7 @@
 * `dotnet -h` for .NET Core CLI help
 * Created db connection string in json file
 * 'Update-Database -Context _DBContext' to apply project schema to db
-* Publish CWH model to Github package, following steps [here](https://help.github.com/en/packages/publishing-and-managing-packages/publishing-a-package) and [here](https://help.github.com/en/packages/using-github-packages-with-your-projects-ecosystem/configuring-dotnet-cli-for-use-with-github-packages)
-
+* Publish CWH model to Github package, following steps [here](https://help.github.com/en/packages/publishing-and-managing-packages/publishing-a-package) and [here](https://help.github.com/en/packages/using-github-packages-with-your-projects-ecosystem/configuring-dotnet-cli-for-use-with-github-packages) and [here](https://help.github.com/en/actions/publishing-packages-with-github-actions/about-packaging-with-github-actions)
 
 ## 05/02/2020
 * Installed database tables at google cloud
