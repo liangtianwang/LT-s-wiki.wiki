@@ -6,6 +6,8 @@
 * `dotnet -h` for .NET Core CLI help
 * Created db connection string in json file
 * 'Update-Database -Context _DBContext' to apply project schema to db
+* Publish CWH model to Github package, following steps [here](https://help.github.com/en/packages/publishing-and-managing-packages/publishing-a-package)
+
 
 ## 05/02/2020
 * Installed database tables at google cloud
