@@ -1,6 +1,12 @@
 # LTW'S developer dairy
+## 30/02/2020
+* Installed CWH.Model package to CWH.Service
+   * Add github nuget server source using <user name> and personal token to VS
+   * github nuget server url `https://nuget.pkg.github.com/liangtianwang/index.json`
+   * Add dependency in CWH.Service project file
+ 
 
-## 29/02/202
+## 29/02/2020
 * Updated CWH model using EF core Migration 
 * `add-migration InitialCreate -Context _DBContext` to get inital files, all commands see [here](https://docs.microsoft.com/en-us/ef/core/miscellaneous/cli/powershell)
 * `dotnet -h` for .NET Core CLI help
