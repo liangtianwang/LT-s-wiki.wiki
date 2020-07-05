@@ -1,4 +1,7 @@
 # LTW'S developer dairy
+## 05/07/2020
+* Installed PostgreSQL, default password for admin '1'
+
 ## 30/02/2020
 * Installed CWH.Model package to CWH.Service
    * Add github nuget server source using user name and personal token to VS by adding nuget.config file under AppData/roaming/NuGet/NuGet.Config
