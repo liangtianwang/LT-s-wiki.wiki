@@ -1,15 +1,18 @@
 # LTW'S developer dairy
 ## 05/07/2020
-*
+To use github package, add github URL to nuget.config file under AppData/roaming/NuGet/NuGet.Config, format:
+```
+  <packageSourceCredentials>
+    <github>
+        <add key="Username" value="liangtianwang" />
+        <add key="Password" value="41bfbaa464da6d10ec7be431902486fc0b2d0c57" />
+    </github>
+  </packageSourceCredentials>
+```
 
 ## 30/02/2020
 * Installed CWH.Model package to CWH.Service
-   * Add github nuget server source using user name and personal token to VS by adding nuget.config file under AppData/roaming/NuGet/NuGet.Config, format:```<packageSourceCredentials>
-    <github>
-        <add key="Username" value="liangtianwang" />
-        <add key="Password" value="_token_" />
-    </github>
-  </packageSourceCredentials>```
+   * Add github nuget server source using user name and personal token to VS
    * github nuget server url `https://nuget.pkg.github.com/liangtianwang/index.json`
    * Add dependency in CWH.Service project file
  
