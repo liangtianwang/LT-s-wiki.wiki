@@ -1,9 +1,10 @@
 # LTW'S developer dairy
 ## 05/07/2020
 * Reinstalled PC a few days ago
-* Reinstalled VS, VS code, MSSQL etc.
-* About dotnet restore for github package:
-To use github package, add github URL to nuget.config file under AppData/roaming/NuGet/NuGet.Config, format:
+* Reinstalled VS, VS code, MSSQL (sa/sa1) etc.
+* Restored database using EF following steps in ## 29/02/2020
+* Resotred Model package as mentioned steps in ## 30/02/2020.
+Note: To use github package, add github URL to nuget.config file under AppData/roaming/NuGet/NuGet.Config, format:
 ```
   <packageSourceCredentials>
     <github>
