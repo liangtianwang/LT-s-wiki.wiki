@@ -1,7 +1,7 @@
 # LTW'S developer dairy
 ## 30/02/2020
 * Installed CWH.Model package to CWH.Service
-   * Add github nuget server source using 'user name' and personal token to VS by adding nuget.config file
+   * Add github nuget server source using user name and personal token to VS by adding nuget.config file under AppData/roaming/NuGet/NuGet.Config
    * github nuget server url `https://nuget.pkg.github.com/liangtianwang/index.json`
    * Add dependency in CWH.Service project file
  
