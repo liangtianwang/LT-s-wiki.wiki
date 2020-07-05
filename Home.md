@@ -1,6 +1,6 @@
 # LTW'S developer dairy
 ## 05/07/2020
-* Installed PostgreSQL, default password for admin '1'
+*
 
 ## 30/02/2020
 * Installed CWH.Model package to CWH.Service
