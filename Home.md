@@ -1,5 +1,8 @@
 # LTW'S developer dairy
 ## 05/07/2020
+* Reinstalled PC a few days ago
+* Reinstalled VS, VS code, MSSQL etc.
+* About dotnet restore for github package:
 To use github package, add github URL to nuget.config file under AppData/roaming/NuGet/NuGet.Config, format:
 ```
   <packageSourceCredentials>
