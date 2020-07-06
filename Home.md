@@ -1,9 +1,9 @@
 # LTW'S developer dairy
 ## 06/07/2020
 
-Study .net core framework basis:
+Study .net core basis:
 
-* DI
+* DI: Injecting service, config
 * Scope: singleton scoped transient
 * Configuration: key value pairs loaded from different source, use bind() to bind to class (options)
 * Options: IOption/IOptionSnapShot/IOptionMonitor
