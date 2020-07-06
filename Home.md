@@ -1,4 +1,15 @@
 # LTW'S developer dairy
+## 06/07/2020
+
+Study .net core framework basis:
+
+* DI
+* Scope: singleton scoped transient
+* Configuration: key value pairs loaded from different source, use bind() to bind to class (options)
+* Options: IOption/IOptionSnapShot/IOptionMonitor
+* Validation: validating options
+
+
 ## 05/07/2020
 * Reinstalled PC a few days ago
 * Reinstalled VS, VS code, MSSQL (sa/sa1) etc.
