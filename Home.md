@@ -1,4 +1,13 @@
 # LTW'S developer dairy
+## 07 - 11/07/2020
+Study Angular basis:
+Component,
+MVVM
+DI
+Service,
+get/post
+router
+
 ## 06/07/2020
 
 Study .net core basis:
