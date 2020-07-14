@@ -29,7 +29,7 @@ Note: To use github package, add github URL to nuget.config file under AppData/r
   <packageSourceCredentials>
     <github>
         <add key="Username" value="liangtianwang" />
-        <add key="Password" value="41bfbaa464da6d10ec7be431902486fc0b2d0c57" />
+        <add key="Password" value="<secret>" />
     </github>
   </packageSourceCredentials>
 ```
