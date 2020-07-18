@@ -12,7 +12,7 @@
 }
 ```
 * Build the theme `npm run build-themes`
-* Customise the theme -> TODO
+* TODO:Customise the theme
 * Run app
 
 ## 07 - 11/07/2020
