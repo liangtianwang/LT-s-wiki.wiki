@@ -1,8 +1,8 @@
 # LTW'S developer dairy
 ## 18/07/2020
 * Testing DevExtreme demo for Angular [here](https://github.com/DevExpress/devextreme-angular-template/blob/master/README.md)
-* Switch theme [here](https://js.devexpress.com/Documentation/Guide/Angular_Components/Getting_Started/Add_DevExtreme_to_an_Angular_CLI_Application/#Configure_Stylesheets)
-* Build theme [here](https://js.devexpress.com/Documentation/Guide/Themes_and_Styles/ThemeBuilder/)
+* Step by step [here](https://js.devexpress.com/Documentation/Guide/Angular_Components/Getting_Started/Create_a_DevExtreme_Application/)
+* Add app, switch theme, create view etc.
 
 ## 07 - 11/07/2020
 Study Angular basis:
