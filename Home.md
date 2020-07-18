@@ -3,8 +3,7 @@
 * Testing DevExtreme demo for Angular [here](https://github.com/DevExpress/devextreme-angular-template/blob/master/README.md)
 * Step by step [here](https://js.devexpress.com/Documentation/Guide/Angular_Components/Getting_Started/Create_a_DevExtreme_Application/)
 * Add app `npx devextreme-cli new angular-app app-name`
-* Build matieral theme [here](https://devexpress.github.io/ThemeBuilder/)
-* Apply theme in `src\themes\metadata.base.json or src\themes\metadata.additional.json`
+* Apply an existing theme in `src\themes\metadata.base.json or src\themes\metadata.additional.json`
 ```
 {
     // ...
@@ -13,6 +12,8 @@
 }
 ```
 * Build the theme `npm run build-themes`
+* Import the theme json src\themes\metadata.base.json or src\themes\metadata.additional.json to [theme buillder](https://devexpress.github.io/ThemeBuilder/) and customise it
+* Rebuild theme
 * Run app
 
 ## 07 - 11/07/2020
