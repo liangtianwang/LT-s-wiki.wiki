@@ -2,7 +2,16 @@
 ## 18/07/2020
 * Testing DevExtreme demo for Angular [here](https://github.com/DevExpress/devextreme-angular-template/blob/master/README.md)
 * Step by step [here](https://js.devexpress.com/Documentation/Guide/Angular_Components/Getting_Started/Create_a_DevExtreme_Application/)
-* Add app, switch theme, create view etc.
+* Add app `npx devextreme-cli new angular-app app-name`
+* Switch theme
+```
+{
+    // ...
+    "baseTheme": "material.blue.light",
+    // ...
+}
+```
+*create view etc.
 
 ## 07 - 11/07/2020
 Study Angular basis:
