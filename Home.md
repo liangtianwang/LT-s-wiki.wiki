@@ -12,8 +12,7 @@
 }
 ```
 * Build the theme `npm run build-themes`
-* Import the theme json src\themes\metadata.base.json or src\themes\metadata.additional.json to [theme buillder](https://devexpress.github.io/ThemeBuilder/) and customise it
-* Override src\themes\metadata.base.json or src\themes\metadata.additional.json with customised style
+* Customise the theme -> TODO
 * Run app
 
 ## 07 - 11/07/2020
