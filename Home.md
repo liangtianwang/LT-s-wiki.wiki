@@ -3,7 +3,8 @@
 * Testing DevExtreme demo for Angular [here](https://github.com/DevExpress/devextreme-angular-template/blob/master/README.md)
 * Step by step [here](https://js.devexpress.com/Documentation/Guide/Angular_Components/Getting_Started/Create_a_DevExtreme_Application/)
 * Add app `npx devextreme-cli new angular-app app-name`
-* Switch theme
+* Build matieral theme [here](https://devexpress.github.io/ThemeBuilder/)
+* Apply theme in `src\themes\metadata.base.json or src\themes\metadata.additional.json`
 ```
 {
     // ...
@@ -11,7 +12,8 @@
     // ...
 }
 ```
-*create view etc.
+* Build the theme `npm run build-themes`
+* Run app
 
 ## 07 - 11/07/2020
 Study Angular basis:
