@@ -7,7 +7,7 @@ The first step is to create a GitHub account, and then create a repository for y
 
 Then all you need to do is run ng build --prod --output-path docs --base-href PROJECT_NAME, where PROJECT_NAME is the name of your project in GitHub. Make a copy of docs/index.html and name it docs/404.html.
 
-Commit your changes and push. On the GitHub project page, configure it to publish from the docs folder.
+Commit your changes and push. On the GitHub project page, configure it to github page following steps [here](https://docs.github.com/en/github/working-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site#publishing-your-github-pages-site-from-a-docs-folder-on-your-master-branch).
 
 And that's all you need to do! Now you can see your page at https://USER_NAME.github.io/PROJECT_NAME/.
 
