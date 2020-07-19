@@ -1,7 +1,6 @@
 # LTW'S developer dairy
 ## 19/07/2020
-Deploy to GitHub Pages
-A simple way to deploy your Angular app is to use GitHub Pages.
+* Deploy to GitHub Pages: A simple way to deploy your Angular app is to use GitHub Pages.
 
 The first step is to create a GitHub account, and then create a repository for your project. Make a note of the user name and project name in GitHub.
 
@@ -15,6 +14,9 @@ You can also use angular-cli-ghpages, a full featured package that does this all
 
 ngh --dir=dist/docs
 It takes care of pushing to the gh-pages branch and copying your index.html to 404.html.
+
+* Use a github action, follow steps [here](https://github.com/marketplace/actions/angular-deploy-gh-pages-actions)
+
 
 ## 18/07/2020
 * Testing DevExtreme demo for Angular [here](https://github.com/DevExpress/devextreme-angular-template/blob/master/README.md)
