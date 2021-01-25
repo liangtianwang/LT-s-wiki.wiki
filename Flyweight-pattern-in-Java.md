@@ -14,3 +14,6 @@ As a result when comparing reference between a and b for an int less that 127 as
 int a = 56;
 int b = a;
 
+
+C# does not use flyweight in this scenario.
+
