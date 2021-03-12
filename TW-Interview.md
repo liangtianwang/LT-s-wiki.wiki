@@ -13,3 +13,6 @@ Round 3: Cultural and behavioural interview 26/02/2021
 Round 4: Pair Programming interview 02/03/2021
 
 Round 5: Leadership interview 05/03/2021
+
+got offer 10/03/2021
+accepted offer 12/03/2021
